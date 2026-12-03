@@ -27,7 +27,7 @@
     </g>
     <circle cx="150" cy="170" r="64" fill="url(#body)"/>
     <g clip-path="url(#disc)"><g class="spin"><rect x="-42" y="136" width="384" height="4" fill="#FFFFFF" fill-opacity="0.22"/><rect x="-42" y="156" width="384" height="8" fill="#5D8C9E" fill-opacity="0.28"/><rect x="-42" y="178" width="384" height="3" fill="#FFFFFF" fill-opacity="0.2"/><rect x="-42" y="194" width="384" height="7" fill="#4F7D8F" fill-opacity="0.25"/></g></g>
-    <path d="M126 172 l17 17 l33 -38" stroke="#F4FAFC" stroke-opacity=".92" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    
     <circle cx="150" cy="170" r="64" fill="url(#shade)"/>
     <g clip-path="url(#front)"><g transform="rotate(-14 150 170)">
       <path d="M26 170 a124 30 0 1 0 248 0 a124 30 0 1 0 -248 0" fill="none" stroke="#9CC8D6" stroke-opacity=".5"/>
