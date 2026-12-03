@@ -4,8 +4,8 @@
 
 <p align="center">
   <a href="https://argosleads.com"><img alt="argosleads.com" src="https://img.shields.io/badge/argosleads.com-FFB000?style=for-the-badge&labelColor=080A0E&color=080A0E"></a>
-  <a href="https://github.com/caiobelatodemartine-cmd/argos"><img alt="Argos" src="https://img.shields.io/badge/vitrine%20do%20Argos-080A0E?style=for-the-badge&labelColor=080A0E&color=C6A15B"></a>
-  <a href="https://github.com/caiobelatodemartine-cmd/engineering-excellence"><img alt="engineering-excellence" src="https://img.shields.io/badge/skill%20open%20source-080A0E?style=for-the-badge&labelColor=080A0E&color=FFB000"></a>
+  <a href="https://github.com/DevKima/argos"><img alt="Argos" src="https://img.shields.io/badge/vitrine%20do%20Argos-080A0E?style=for-the-badge&labelColor=080A0E&color=C6A15B"></a>
+  <a href="https://github.com/DevKima/engineering-excellence"><img alt="engineering-excellence" src="https://img.shields.io/badge/skill%20open%20source-080A0E?style=for-the-badge&labelColor=080A0E&color=FFB000"></a>
 </p>
 
 <br>
@@ -29,7 +29,7 @@ O que dá para mostrar está abaixo.
 
 ## Missões em órbita
 
-<a href="https://github.com/caiobelatodemartine-cmd/argos"><img src="assets/mission-argos.svg" alt="Argos: prospecção B2B local para Windows. 691 testes, dados pessoais cifrados no disco, nenhum envio sem confirmação." width="100%"></a>
+<a href="https://github.com/DevKima/argos"><img src="assets/mission-argos.svg" alt="Argos: prospecção B2B local para Windows. 691 testes, dados pessoais cifrados no disco, nenhum envio sem confirmação." width="100%"></a>
 
 Encontra empresas reais por nicho e cidade, cruza com o cadastro de CNPJ da Receita Federal, pontua o
 encaixe com IA e monta listas prontas para contato. Electron e React na frente, SQLite cifrado na máquina
@@ -40,7 +40,7 @@ manual, porque outreach automático queima o domínio de quem comprou.
 
 <br><br>
 
-<a href="https://github.com/caiobelatodemartine-cmd/engineering-excellence"><img src="assets/mission-ee.svg" alt="engineering-excellence: skill para agentes de código de IA. 4 ferramentas, 0 dependências, regras cobradas de 0 a 100% no teste." width="100%"></a>
+<a href="https://github.com/DevKima/engineering-excellence"><img src="assets/mission-ee.svg" alt="engineering-excellence: skill para agentes de código de IA. 4 ferramentas, 0 dependências, regras cobradas de 0 a 100% no teste." width="100%"></a>
 
 Cada erro que o agente comete vira uma checagem automática (tipo, regra de lint, teste, restrição no
 banco) em vez de mais uma linha de instrução. Vem com quatro ferramentas que medem o quanto dá para
