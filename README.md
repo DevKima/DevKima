@@ -29,46 +29,25 @@ O que dá para mostrar está abaixo.
 
 ## Missões em órbita
 
-<table>
-<tr>
-<td width="120" valign="top">
-  <img src="assets/argos-mark.svg" alt="" width="88">
-</td>
-<td valign="top">
+<a href="https://github.com/caiobelatodemartine-cmd/argos"><img src="assets/mission-argos.svg" alt="Argos: prospecção B2B local para Windows. 691 testes, dados pessoais cifrados no disco, nenhum envio sem confirmação." width="100%"></a>
 
-### [Argos](https://github.com/caiobelatodemartine-cmd/argos)
+Encontra empresas reais por nicho e cidade, cruza com o cadastro de CNPJ da Receita Federal, pontua o
+encaixe com IA e monta listas prontas para contato. Electron e React na frente, SQLite cifrado na máquina
+do cliente, Supabase só para conta e licença. A busca para em `review` e o disparo exige confirmação
+manual, porque outreach automático queima o domínio de quem comprou.
 
-**Prospecção B2B local para Windows.** Encontra empresas reais por nicho e cidade,
-cruza com o cadastro de CNPJ da Receita Federal, pontua o encaixe com IA e monta
-listas prontas para contato.
+<sub>Electron · React · TypeScript · SQLite · Supabase · Stripe · Gmail API</sub>
 
-Electron e React na frente, SQLite cifrado na máquina do cliente, Supabase apenas
-para conta e direito de uso. O envio nunca é automático: a busca para em `review` e
-o disparo exige confirmação manual, porque outreach automático queima o domínio de
-quem comprou.
+<br><br>
 
-<sub>Electron · React · TypeScript · SQLite · Supabase · Stripe · Gmail API · 691 testes</sub>
+<a href="https://github.com/caiobelatodemartine-cmd/engineering-excellence"><img src="assets/mission-ee.svg" alt="engineering-excellence: skill para agentes de código de IA. 4 ferramentas, 0 dependências, regras cobradas de 0 a 100% no teste." width="100%"></a>
 
-</td>
-</tr>
-<tr>
-<td width="120" valign="top">
-  <img src="assets/ee-mark.svg" alt="" width="88">
-</td>
-<td valign="top">
+Cada erro que o agente comete vira uma checagem automática (tipo, regra de lint, teste, restrição no
+banco) em vez de mais uma linha de instrução. Vem com quatro ferramentas que medem o quanto dá para
+confiar num agente dentro de um repositório. Baseada na palestra "All Code Is Slop (Except Mine)", da
+Lauren Tan.
 
-### [engineering-excellence](https://github.com/caiobelatodemartine-cmd/engineering-excellence)
-
-**Skill para agentes de código de IA.** Cada erro que o agente comete vira uma
-checagem automática (tipo, regra de lint, teste, restrição no banco) em vez de mais
-uma linha de instrução, e o agente prova que o trabalho funciona rodando o app de
-verdade. Baseada na palestra "All Code Is Slop (Except Mine)", da Lauren Tan.
-
-<sub>Claude Code · Codex · open source · MIT</sub>
-
-</td>
-</tr>
-</table>
+<sub>Claude Code · Codex · Cursor · Node · MIT</sub>
 
 <br>
 
