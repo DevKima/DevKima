@@ -40,7 +40,7 @@ manual, porque outreach automático queima o domínio de quem comprou.
 
 <br><br>
 
-<a href="https://github.com/DevKima/engineering-excellence"><img src="assets/mission-ee.svg" alt="engineering-excellence: skill para agentes de código de IA. 4 ferramentas, 0 dependências, regras cobradas de 0 a 100% no teste." width="100%"></a>
+<a href="https://github.com/DevKima/engineering-excellence"><img src="assets/mission-skill.svg" alt="engineering-excellence: skill para agentes de código de IA. 4 ferramentas, 0 dependências, regras cobradas de 0 a 100% no teste." width="100%"></a>
 
 Cada erro que o agente comete vira uma checagem automática (tipo, regra de lint, teste, restrição no
 banco) em vez de mais uma linha de instrução. Vem com quatro ferramentas que medem o quanto dá para
