@@ -49,6 +49,16 @@ Lauren Tan.
 
 <sub>Claude Code · Codex · Cursor · Node · MIT</sub>
 
+<br><br>
+
+<a href="https://github.com/DevKima/project-brief"><img src="assets/mission-brief.svg" alt="project-brief: skill para agentes de código de IA. 5 perguntas feitas uma vez, guardadas no BRIEF.md, testada em 4 cenários." width="100%"></a>
+
+Antes de construir, o agente faz cinco perguntas ao dono, uma vez só: o que o app faz, que problema
+resolve, o que se faz hoje no lugar, quem mais ganha e como saber que ficou pronto. As respostas ficam num
+`BRIEF.md` que toda sessão nova lê, e a última vira critérios conferidos por teste.
+
+<sub>Claude Code · Codex · Cursor · MIT</sub>
+
 <br>
 
 ## Arsenal
