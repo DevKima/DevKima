@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="DevKimaa. Software que sobrevive fora da minha máquina." width="100%">
+  <img src="assets/header.svg" alt="DevKima. Software que sobrevive fora da minha máquina." width="100%">
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 <br>
 
 ```text
-caio@devkimaa:~$ cat missao.txt
+caio@devkima:~$ cat missao.txt
 
 Construo software que precisa sobreviver
 fora da minha máquina:
@@ -106,6 +106,6 @@ guarda para sempre.
 
 <p align="center">
   <sub>
-    <code>caio@devkimaa:~$ contato</code> &nbsp; <a href="https://argosleads.com">argosleads.com</a>
+    <code>caio@devkima:~$ contato</code> &nbsp; <a href="https://argosleads.com">argosleads.com</a>
   </sub>
 </p>
