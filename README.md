@@ -1,23 +1,33 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Caio Demartine" width="100%">
+  <img src="assets/header.svg" alt="DevKimaa. Software que sobrevive fora da minha máquina." width="100%">
 </p>
 
 <p align="center">
-  <a href="https://argosleads.com"><img alt="argosleads.com" src="https://img.shields.io/badge/argosleads.com-C6A15B?style=flat-square&labelColor=101820&color=C6A15B"></a>
-  <a href="https://github.com/caiobelatodemartine-cmd/argos"><img alt="Argos" src="https://img.shields.io/badge/vitrine%20do%20Argos-101820?style=flat-square&labelColor=101820&color=4F5D4E"></a>
+  <a href="https://argosleads.com"><img alt="argosleads.com" src="https://img.shields.io/badge/argosleads.com-FFB000?style=for-the-badge&labelColor=080A0E&color=080A0E"></a>
+  <a href="https://github.com/caiobelatodemartine-cmd/argos"><img alt="Argos" src="https://img.shields.io/badge/vitrine%20do%20Argos-080A0E?style=for-the-badge&labelColor=080A0E&color=C6A15B"></a>
+  <a href="https://github.com/caiobelatodemartine-cmd/engineering-excellence"><img alt="engineering-excellence" src="https://img.shields.io/badge/skill%20open%20source-080A0E?style=for-the-badge&labelColor=080A0E&color=FFB000"></a>
 </p>
 
 <br>
 
-Construo software que precisa sobreviver fora da minha máquina: instalador que
-roda no Windows de outra pessoa, banco que isola um cliente do outro, licença que
-não dá para burlar com o inspetor do navegador, texto legal que aguenta a LGPD.
+```text
+caio@devkimaa:~$ cat missao.txt
 
-A maior parte do meu trabalho é privada. O que dá para mostrar está abaixo.
+Construo software que precisa sobreviver
+fora da minha máquina:
+
+> instalador que roda no Windows de outra pessoa
+> banco que isola um cliente do outro
+> licença que não se burla com o inspetor do navegador
+> texto legal que aguenta a LGPD
+
+A maior parte do meu trabalho é privada.
+O que dá para mostrar está abaixo.
+```
 
 <br>
 
-## No que estou trabalhando
+## Missões em órbita
 
 <table>
 <tr>
@@ -41,11 +51,28 @@ quem comprou.
 
 </td>
 </tr>
+<tr>
+<td width="120" valign="top">
+  <img src="assets/ee-mark.svg" alt="" width="88">
+</td>
+<td valign="top">
+
+### [engineering-excellence](https://github.com/caiobelatodemartine-cmd/engineering-excellence)
+
+**Skill para agentes de código de IA.** Cada erro que o agente comete vira uma
+checagem automática (tipo, regra de lint, teste, restrição no banco) em vez de mais
+uma linha de instrução, e o agente prova que o trabalho funciona rodando o app de
+verdade. Baseada na palestra "All Code Is Slop (Except Mine)", da Lauren Tan.
+
+<sub>Claude Code · Codex · open source · MIT</sub>
+
+</td>
+</tr>
 </table>
 
 <br>
 
-## Stack
+## Arsenal
 
 | Camada | O que eu uso |
 | --- | --- |
@@ -58,7 +85,7 @@ quem comprou.
 
 <br>
 
-## Como eu trabalho
+## Protocolos
 
 **Lógica pura no contrato, efeito colateral na borda.** Quota, licença e template
 não tocam disco nem rede, então rodam em teste sem subir a aplicação. É o que
@@ -79,6 +106,6 @@ guarda para sempre.
 
 <p align="center">
   <sub>
-    Fale comigo por <a href="https://argosleads.com">argosleads.com</a>.
+    <code>caio@devkimaa:~$ contato</code> &nbsp; <a href="https://argosleads.com">argosleads.com</a>
   </sub>
 </p>
