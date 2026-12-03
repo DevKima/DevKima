@@ -4,7 +4,10 @@
     .corona { transform-origin: 1095px 160px; animation: breathe 7s ease-in-out infinite; }
     @keyframes twinkle { 0%, 100% { opacity: 1; } 50% { opacity: 0.15; } }
     @keyframes breathe { 0%, 100% { transform: scale(1); opacity: 0.95; } 50% { transform: scale(1.06); opacity: 1; } }
-    @media (prefers-reduced-motion: reduce) { .tw, .corona { animation: none; } }
+    .tg { transform-box: fill-box; transform-origin: center; animation: ping 6s cubic-bezier(.23,1,.32,1) infinite; }
+    .t2 { animation-delay: .5s; } .t3 { animation-delay: 1s; }
+    @keyframes ping { 0%, 18%, 100% { transform: scale(1); opacity: .85; } 6% { transform: scale(1.7); opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .tw, .corona, .tg { animation: none; } }
   </style>
   <defs>
     <filter id="blur40" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
@@ -352,11 +355,11 @@
     </g>
     <rect width="1280" height="320" fill="url(#readable)"/>
     <g font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', SFMono-Regular, Consolas, monospace">
-      <text x="72" y="96" font-size="17" fill="#9A927F">caio@devkima:~$ <tspan fill="#F2E6CC">whoami</tspan></text>
-      <text x="68" y="172" font-size="76" font-weight="700" fill="#F2E6CC" letter-spacing="-2">DevKima</text>
-      <text x="72" y="216" font-size="20" fill="#F2E6CC" fill-opacity="0.88">Software que sobrevive fora da minha máquina.</text>
-      <text x="72" y="252" font-size="15" fill="#FFB000" fill-opacity="0.92">segurança  ·  desktop  ·  agentes de IA</text>
+      <text x="72" y="96" font-size="17" fill="#8995A0">caio@devkima:~$ <tspan fill="#E9EDF0">whoami</tspan></text>
+      <text x="68" y="172" font-size="76" font-weight="700" fill="#E9EDF0" letter-spacing="-2">DevKima</text>
+      <text x="72" y="216" font-size="20" fill="#E9EDF0" fill-opacity="0.88">Software que sobrevive fora da minha máquina.</text>
+      <g font-size="15" fill="#E9EDF0" fill-opacity="0.82"><circle class="tg t1" cx="77" cy="247" r="4" fill="#C9775A"/><text x="90" y="252">segurança</text><circle class="tg t2" cx="203" cy="247" r="4" fill="#7FA6C4"/><text x="216" y="252">desktop</text><circle class="tg t3" cx="311" cy="247" r="4" fill="#D9B48A"/><text x="324" y="252">agentes de IA</text></g>
     </g>
   </g>
-  <rect x="0.5" y="0.5" width="1279" height="319" rx="14" fill="none" stroke="#FFB000" stroke-opacity="0.16"/>
+  <rect x="0.5" y="0.5" width="1279" height="319" rx="14" fill="none" stroke="#E9EDF0" stroke-opacity="0.08"/>
 </svg>

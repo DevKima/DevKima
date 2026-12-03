@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://argosleads.com"><img alt="argosleads.com" src="https://img.shields.io/badge/argosleads.com-FFB000?style=for-the-badge&labelColor=080A0E&color=080A0E"></a>
-  <a href="https://github.com/DevKima/argos"><img alt="Argos" src="https://img.shields.io/badge/vitrine%20do%20Argos-080A0E?style=for-the-badge&labelColor=080A0E&color=C6A15B"></a>
-  <a href="https://github.com/DevKima/engineering-excellence"><img alt="engineering-excellence" src="https://img.shields.io/badge/skill%20open%20source-080A0E?style=for-the-badge&labelColor=080A0E&color=FFB000"></a>
+  <a href="https://argosleads.com"><img alt="argosleads.com" src="https://img.shields.io/badge/argosleads.com-161C24?style=for-the-badge&labelColor=161C24&color=161C24"></a>
+  <a href="https://github.com/DevKima/argos"><img alt="Argos" src="https://img.shields.io/badge/vitrine%20do%20Argos-6B4E33?style=for-the-badge&labelColor=6B4E33&color=6B4E33"></a>
+  <a href="https://github.com/DevKima/engineering-excellence"><img alt="engineering-excellence" src="https://img.shields.io/badge/skill%20open%20source-2C5361?style=for-the-badge&labelColor=2C5361&color=2C5361"></a>
 </p>
 
 <br>
